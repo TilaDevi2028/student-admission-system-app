@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Admission System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Student Admission System</h1>
+
+    <input type="text" id="clipno" placeholder="Admission Clip Number">
+
+    <input type="text" id="name" placeholder="Student Name">
+
+    <input type="text" id="roll" placeholder="Roll Number">
+
+    <input type="text" id="department" placeholder="Department">
+
+    <input type="text" id="semester" placeholder="Semester">
+
+    <input type="text" id="phone" placeholder="Phone Number">
+
+    <input type="date" id="date">
+
+    <input type="text" id="fees" placeholder="Fees Amount">
+
+    <select id="feesCollected">
+        <option value="Collected">Fees Collected</option>
+        <option value="Pending">Fees Pending</option>
+    </select>
+
+    <select id="hostel">
+        <option value="Hostel Allotted">Hostel Allotted</option>
+        <option value="Not Allotted">Hostel Not Allotted</option>
+    </select>
+
+    <button onclick="addStudent()">Add Student</button>
+
+    <br><br>
+
+    <input type="text" id="search" placeholder="Search Student" onkeyup="searchStudent()">
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Clip No</th>
+                <th>Name</th>
+                <th>Roll</th>
+                <th>Department</th>
+                <th>Semester</th>
+                <th>Phone</th>
+                <th>Admission Date</th>
+                <th>Fees</th>
+                <th>Fees Status</th>
+                <th>Hostel</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="studentList">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

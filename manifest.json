@@ -1,0 +1,40 @@
+{
+  "students": [
+    {
+      "clipno": "ADM001",
+      "name": "Rahul Sharma",
+      "roll": "CSE101",
+      "department": "Computer Science",
+      "semester": "1st",
+      "phone": "9876543210",
+      "date": "2026-06-04",
+      "fees": "50000",
+      "feesCollected": "Collected",
+      "hostel": "Hostel Allotted"
+    },
+    {
+      "clipno": "ADM002",
+      "name": "Priya Das",
+      "roll": "ECE102",
+      "department": "Electronics",
+      "semester": "2nd",
+      "phone": "9123456780",
+      "date": "2026-06-05",
+      "fees": "45000",
+      "feesCollected": "Pending",
+      "hostel": "Not Allotted"
+    },
+    {
+      "clipno": "ADM003",
+      "name": "Amit Kumar",
+      "roll": "ME103",
+      "department": "Mechanical",
+      "semester": "3rd",
+      "phone": "9988776655",
+      "date": "2026-06-06",
+      "fees": "48000",
+      "feesCollected": "Collected",
+      "hostel": "Hostel Allotted"
+    }
+  ]
+}
